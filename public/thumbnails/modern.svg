@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340" preserveAspectRatio="xMidYMid meet">
+  <rect width="240" height="340" fill="#ffffff"/>
+
+  <!-- Full-width teal masthead -->
+  <rect x="0" y="0" width="240" height="68" fill="#2D6A5F"/>
+  <text x="20" y="32" font-family="'DM Sans', sans-serif" font-size="15" font-weight="bold" fill="#ffffff">John Doe</text>
+  <text x="20" y="52" font-family="'DM Sans', sans-serif" font-size="7" fill="#ffffff" opacity="0.92">email@example.com  •  +1 555 0100  •  linkedin/jdoe  •  San Francisco</text>
+
+  <!-- EXPERIENCE -->
+  <text x="20" y="94" font-family="'DM Sans', sans-serif" font-size="9.5" font-weight="bold" fill="#2D6A5F" letter-spacing="0.4">EXPERIENCE</text>
+  <rect x="20" y="98" width="16" height="2.5" rx="1" fill="#2D6A5F"/>
+
+  <!-- Experience cards with accent left border -->
+  <rect x="20" y="108" width="200" height="38" fill="#2D6A5F" fill-opacity="0.05" rx="2"/>
+  <rect x="20" y="108" width="3" height="38" fill="#2D6A5F"/>
+  <text x="30" y="120" font-family="'DM Sans', sans-serif" font-size="7" font-weight="bold" fill="#1f2933">Senior Engineer</text>
+  <text x="218" y="120" text-anchor="end" font-family="'DM Sans', sans-serif" font-size="6" fill="#94a3b8">2022 — Present</text>
+  <text x="30" y="129" font-family="'DM Sans', sans-serif" font-size="6.5" font-weight="600" fill="#52606d">Acme Corporation</text>
+  <rect x="30" y="134" width="180" height="2" rx="1" fill="#e2e8f0"/>
+  <rect x="30" y="139" width="170" height="2" rx="1" fill="#e2e8f0"/>
+
+  <rect x="20" y="152" width="200" height="36" fill="#2D6A5F" fill-opacity="0.05" rx="2"/>
+  <rect x="20" y="152" width="3" height="36" fill="#2D6A5F"/>
+  <text x="30" y="164" font-family="'DM Sans', sans-serif" font-size="7" font-weight="bold" fill="#1f2933">Software Engineer</text>
+  <text x="218" y="164" text-anchor="end" font-family="'DM Sans', sans-serif" font-size="6" fill="#94a3b8">2020 — 2022</text>
+  <text x="30" y="173" font-family="'DM Sans', sans-serif" font-size="6.5" font-weight="600" fill="#52606d">Startup Inc.</text>
+  <rect x="30" y="178" width="178" height="2" rx="1" fill="#e2e8f0"/>
+  <rect x="30" y="183" width="150" height="2" rx="1" fill="#e2e8f0"/>
+
+  <!-- SKILLS with accent pills -->
+  <text x="20" y="206" font-family="'DM Sans', sans-serif" font-size="9.5" font-weight="bold" fill="#2D6A5F" letter-spacing="0.4">SKILLS</text>
+  <rect x="20" y="210" width="16" height="2.5" rx="1" fill="#2D6A5F"/>
+
+  <rect x="20" y="218" width="40" height="14" rx="7" fill="#2D6A5F"/>
+  <text x="40" y="227.5" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="6.5" fill="#ffffff" font-weight="500">React</text>
+  <rect x="64" y="218" width="40" height="14" rx="7" fill="#2D6A5F"/>
+  <text x="84" y="227.5" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="6.5" fill="#ffffff" font-weight="500">Node</text>
+  <rect x="108" y="218" width="48" height="14" rx="7" fill="#2D6A5F"/>
+  <text x="132" y="227.5" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="6.5" fill="#ffffff" font-weight="500">Python</text>
+  <rect x="160" y="218" width="44" height="14" rx="7" fill="#2D6A5F"/>
+  <text x="182" y="227.5" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="6.5" fill="#ffffff" font-weight="500">Docker</text>
+
+  <rect x="20" y="236" width="50" height="14" rx="7" fill="#2D6A5F"/>
+  <text x="45" y="245.5" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="6.5" fill="#ffffff" font-weight="500">GraphQL</text>
+  <rect x="74" y="236" width="36" height="14" rx="7" fill="#2D6A5F"/>
+  <text x="92" y="245.5" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="6.5" fill="#ffffff" font-weight="500">AWS</text>
+  <rect x="114" y="236" width="32" height="14" rx="7" fill="#2D6A5F"/>
+  <text x="130" y="245.5" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="6.5" fill="#ffffff" font-weight="500">Git</text>
+
+  <!-- EDUCATION -->
+  <text x="20" y="276" font-family="'DM Sans', sans-serif" font-size="9.5" font-weight="bold" fill="#2D6A5F" letter-spacing="0.4">EDUCATION</text>
+  <rect x="20" y="280" width="16" height="2.5" rx="1" fill="#2D6A5F"/>
+  <text x="20" y="296" font-family="'DM Sans', sans-serif" font-size="7" font-weight="bold" fill="#1f2933">Massachusetts Institute of Technology</text>
+  <text x="20" y="306" font-family="'DM Sans', sans-serif" font-size="6.5" fill="#52606d">BSc Computer Science  ·  2018 — 2022</text>
+</svg>

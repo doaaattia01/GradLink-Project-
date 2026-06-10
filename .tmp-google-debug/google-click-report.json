@@ -1,0 +1,1530 @@
+{
+  "baseline": {
+    "console": 10,
+    "exceptions": 0,
+    "requests": 88,
+    "responses": 82,
+    "failures": 1
+  },
+  "clickEval": {
+    "result": {
+      "type": "object",
+      "subtype": "error",
+      "className": "Error",
+      "description": "Error: Google OAuth button not found\n    at <anonymous>:3:24\n    at <anonymous>:6:5",
+      "objectId": "6584676218962669989.1.1"
+    },
+    "exceptionDetails": {
+      "exceptionId": 1,
+      "text": "Uncaught",
+      "lineNumber": 2,
+      "columnNumber": 17,
+      "scriptId": "23",
+      "stackTrace": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "23",
+            "url": "",
+            "lineNumber": 2,
+            "columnNumber": 23
+          },
+          {
+            "functionName": "",
+            "scriptId": "23",
+            "url": "",
+            "lineNumber": 5,
+            "columnNumber": 4
+          }
+        ]
+      },
+      "exception": {
+        "type": "object",
+        "subtype": "error",
+        "className": "Error",
+        "description": "Error: Google OAuth button not found\n    at <anonymous>:3:24\n    at <anonymous>:6:5",
+        "objectId": "6584676218962669989.1.2"
+      }
+    }
+  },
+  "currentUrl": {
+    "result": {
+      "type": "string",
+      "value": "http://127.0.0.1:5173/auth?mode=login"
+    }
+  },
+  "afterClick": {
+    "console": [
+      {
+        "type": "debug",
+        "args": [
+          "[vite] connecting..."
+        ],
+        "stackTrace": {
+          "callFrames": [
+            {
+              "functionName": "",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 732,
+              "columnNumber": 8
+            }
+          ]
+        },
+        "ts": 1778094865516
+      },
+      {
+        "type": "info",
+        "args": [
+          "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools",
+          "font-weight:bold"
+        ],
+        "stackTrace": {
+          "callFrames": [
+            {
+              "functionName": "",
+              "scriptId": "11",
+              "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=894f3338",
+              "lineNumber": 20102,
+              "columnNumber": 53
+            },
+            {
+              "functionName": "node_modules/react-dom/cjs/react-dom-client.development.js",
+              "scriptId": "11",
+              "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=894f3338",
+              "lineNumber": 20176,
+              "columnNumber": 6
+            },
+            {
+              "functionName": "__require2",
+              "scriptId": "19",
+              "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-PR4QN5HX.js?v=7c7df215",
+              "lineNumber": 13,
+              "columnNumber": 49
+            },
+            {
+              "functionName": "node_modules/react-dom/client.js",
+              "scriptId": "11",
+              "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=894f3338",
+              "lineNumber": 20187,
+              "columnNumber": 23
+            },
+            {
+              "functionName": "__require2",
+              "scriptId": "19",
+              "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-PR4QN5HX.js?v=7c7df215",
+              "lineNumber": 13,
+              "columnNumber": 49
+            },
+            {
+              "functionName": "",
+              "scriptId": "11",
+              "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=894f3338",
+              "lineNumber": 20191,
+              "columnNumber": 15
+            }
+          ]
+        },
+        "ts": 1778094865518
+      },
+      {
+        "type": "log",
+        "args": [
+          "📦 Service Worker registered:",
+          "http://127.0.0.1:5173/"
+        ],
+        "stackTrace": {
+          "callFrames": [
+            {
+              "functionName": "",
+              "scriptId": "7",
+              "url": "http://127.0.0.1:5173/src/main.jsx?t=1778093684175",
+              "lineNumber": 34,
+              "columnNumber": 14
+            }
+          ]
+        },
+        "ts": 1778094865529
+      },
+      {
+        "type": "debug",
+        "args": [
+          "[vite] connected."
+        ],
+        "stackTrace": {
+          "callFrames": [
+            {
+              "functionName": "handleMessage",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 826,
+              "columnNumber": 11
+            },
+            {
+              "functionName": "",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 457,
+              "columnNumber": 41
+            },
+            {
+              "functionName": "dequeue",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 479,
+              "columnNumber": 7
+            },
+            {
+              "functionName": "",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 471,
+              "columnNumber": 8
+            },
+            {
+              "functionName": "enqueue",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 465,
+              "columnNumber": 9
+            },
+            {
+              "functionName": "",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 457,
+              "columnNumber": 27
+            },
+            {
+              "functionName": "onMessage",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 304,
+              "columnNumber": 5
+            },
+            {
+              "functionName": "",
+              "scriptId": "6",
+              "url": "http://127.0.0.1:5173/@vite/client",
+              "lineNumber": 412,
+              "columnNumber": 4
+            }
+          ]
+        },
+        "ts": 1778094865535
+      }
+    ],
+    "exceptions": [],
+    "requests": [
+      {
+        "requestId": "9368.81",
+        "url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.OAuthUi.en_US.ZMwkZ6MzVRM.es5.O/ck=boq-identity.OAuthUi.oxw-dCwzjKg.L.B1.O/am=nh8AAABQBIABAP7_3wBB1OB6BqBAAAAAAAAAAAAYAAAi/d=1/exm=DiaQ5,DqMihc,E87wgc,EFQ78c,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,MI6k7c,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RyvaUb,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YYmHzb,_b,_tp,bTi8wc,byfTOb,cYShmd,eWuMIe,gJzDyc,hGRDJd,hKSk3e,hc6Ubd,inNHtf,kjKdXe,lazG7b,lsjVmc,ltDFwf,lwddkf,m9oV,mI3LFb,mdR7q,n73qwf,oLggrd,qPYxq,qmdT9,rmumx,siKnQd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yRXbo,ywOR5c,z0u0L,zbML3c,zr1jrb,zy0vNb/excm=_b,_tp,errorview/ed=1/wt=2/ujg=1/rs=AOaEmlGlqLPmdTVtIEreguo_Hm3I_GIzTg/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;Qi0VDf:vUyhef;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;UyjXyd:qXkWrc;VlRiDf:j7ZRif;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lGvXed:Gtn19d;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;twueg:ouk7y;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=p3hmRc,LvGhrf,RqjULd",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094863521
+      },
+      {
+        "requestId": "9368.82",
+        "url": "https://play.google.com/log?format=json&hasfast=true&authuser=0",
+        "method": "POST",
+        "type": "Fetch",
+        "ts": 1778094863529
+      },
+      {
+        "requestId": "85E4A15CAB1364D11E765D60FCFE140B",
+        "url": "https://play.google.com/log?format=json&hasfast=true&authuser=0",
+        "method": "OPTIONS",
+        "type": "Other",
+        "ts": 1778094863529
+      },
+      {
+        "requestId": "9368.83",
+        "url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.OAuthUi.en_US.ZMwkZ6MzVRM.es5.O/ck=boq-identity.OAuthUi.oxw-dCwzjKg.L.B1.O/am=nh8AAABQBIABAP7_3wBB1OB6BqBAAAAAAAAAAAAYAAAi/d=1/exm=DiaQ5,DqMihc,E87wgc,EFQ78c,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MI6k7c,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RqjULd,RyvaUb,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YYmHzb,_b,_tp,bTi8wc,byfTOb,cYShmd,eWuMIe,gJzDyc,hGRDJd,hKSk3e,hc6Ubd,inNHtf,kjKdXe,lazG7b,lsjVmc,ltDFwf,lwddkf,m9oV,mI3LFb,mdR7q,n73qwf,oLggrd,p3hmRc,qPYxq,qmdT9,rmumx,siKnQd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yRXbo,ywOR5c,z0u0L,zbML3c,zr1jrb,zy0vNb/excm=_b,_tp,errorview/ed=1/wt=2/ujg=1/rs=AOaEmlGlqLPmdTVtIEreguo_Hm3I_GIzTg/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;Qi0VDf:vUyhef;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;UyjXyd:qXkWrc;VlRiDf:j7ZRif;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lGvXed:Gtn19d;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;twueg:ouk7y;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=Wt6vjf,hhhU8,FCpbqb,WhJNk",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094864322
+      },
+      {
+        "requestId": "9368.84",
+        "url": "https://accounts.google.com/favicon.ico",
+        "method": "GET",
+        "type": "Other",
+        "ts": 1778094864325
+      },
+      {
+        "requestId": "9368.84",
+        "url": "https://www.google.com/favicon.ico",
+        "method": "GET",
+        "type": "Other",
+        "ts": 1778094864686
+      },
+      {
+        "requestId": "A5A905A85CA0133DDD4D81E612C7133B",
+        "url": "http://127.0.0.1:5173/auth?mode=login",
+        "method": "GET",
+        "type": "Document",
+        "ts": 1778094865393
+      },
+      {
+        "requestId": "18664.318",
+        "url": "http://127.0.0.1:5173/@vite/client",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865423
+      },
+      {
+        "requestId": "18664.319",
+        "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap",
+        "method": "GET",
+        "type": "Stylesheet",
+        "ts": 1778094865425
+      },
+      {
+        "requestId": "18664.320",
+        "url": "http://127.0.0.1:5173/src/main.jsx?t=1778093684175",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865427
+      },
+      {
+        "requestId": "18664.330",
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "method": "GET",
+        "type": "Font",
+        "ts": 1778094865429
+      },
+      {
+        "requestId": "18664.333",
+        "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+        "method": "GET",
+        "type": "Font",
+        "ts": 1778094865431
+      },
+      {
+        "requestId": "18664.334",
+        "url": "http://127.0.0.1:5173/@react-refresh",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865433
+      },
+      {
+        "requestId": "18664.335",
+        "url": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865438
+      },
+      {
+        "requestId": "18664.336",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=bd6b0c2a",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865440
+      },
+      {
+        "requestId": "18664.337",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=bd6b0c2a",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865441
+      },
+      {
+        "requestId": "18664.338",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=894f3338",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865442
+      },
+      {
+        "requestId": "18664.339",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=6edf3bc8",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865443
+      },
+      {
+        "requestId": "18664.340",
+        "url": "http://127.0.0.1:5173/src/context/AppContext.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865444
+      },
+      {
+        "requestId": "18664.341",
+        "url": "http://127.0.0.1:5173/src/components/ErrorBoundary.jsx",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865446
+      },
+      {
+        "requestId": "18664.342",
+        "url": "http://127.0.0.1:5173/src/index.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865447
+      },
+      {
+        "requestId": "18664.343",
+        "url": "http://127.0.0.1:5173/src/App.jsx?t=1778093684175",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865448
+      },
+      {
+        "requestId": "18664.344",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-OTTQSYDI.js?v=7c7df215",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865449
+      },
+      {
+        "requestId": "18664.345",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-PR4QN5HX.js?v=7c7df215",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865450
+      },
+      {
+        "requestId": "18664.346",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-DA6N5A2T.js?v=7c7df215",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865452
+      },
+      {
+        "requestId": "18664.347",
+        "url": "http://127.0.0.1:5173/src/services/api.js?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865453
+      },
+      {
+        "requestId": "18664.348",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/lucide-react.js?v=64dc72f9",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865454
+      },
+      {
+        "requestId": "18664.349",
+        "url": "http://127.0.0.1:5173/src/pages/LandingPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865455
+      },
+      {
+        "requestId": "18664.350",
+        "url": "http://127.0.0.1:5173/src/pages/AuthPage.jsx?t=1778093684175",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865456
+      },
+      {
+        "requestId": "18664.351",
+        "url": "http://127.0.0.1:5173/src/pages/OnboardingPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865457
+      },
+      {
+        "requestId": "18664.352",
+        "url": "http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865459
+      },
+      {
+        "requestId": "18664.353",
+        "url": "http://127.0.0.1:5173/src/layouts/RecruiterLayout.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865460
+      },
+      {
+        "requestId": "18664.354",
+        "url": "http://127.0.0.1:5173/src/layouts/AdminLayout.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865461
+      },
+      {
+        "requestId": "18664.355",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/DashboardPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865463
+      },
+      {
+        "requestId": "18664.356",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/CVAnalysisPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865464
+      },
+      {
+        "requestId": "18664.357",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/SkillGapsPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865465
+      },
+      {
+        "requestId": "18664.358",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/SkillRoadmapPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865467
+      },
+      {
+        "requestId": "18664.359",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/LearningPathsPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865468
+      },
+      {
+        "requestId": "18664.360",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/CVEnhancePage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865469
+      },
+      {
+        "requestId": "18664.361",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/GrowthPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865470
+      },
+      {
+        "requestId": "18664.362",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/SettingsPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865471
+      },
+      {
+        "requestId": "18664.363",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/JobBoardPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865472
+      },
+      {
+        "requestId": "18664.364",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/JobDetailPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865473
+      },
+      {
+        "requestId": "18664.365",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/InterviewPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865474
+      },
+      {
+        "requestId": "18664.366",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/RecruiterInboxPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865475
+      },
+      {
+        "requestId": "18664.367",
+        "url": "http://127.0.0.1:5173/src/pages/community/CommunityPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865476
+      },
+      {
+        "requestId": "18664.368",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/RecruiterDashboardPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865477
+      },
+      {
+        "requestId": "18664.369",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/PostJobPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865478
+      },
+      {
+        "requestId": "18664.370",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/MyJobsPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865480
+      },
+      {
+        "requestId": "18664.371",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/JobApplicantsPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865481
+      },
+      {
+        "requestId": "18664.372",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/RecruiterInboxPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865482
+      },
+      {
+        "requestId": "18664.373",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/RecruiterApplicantDetailPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865483
+      },
+      {
+        "requestId": "18664.374",
+        "url": "http://127.0.0.1:5173/src/components/ChatWidget.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865484
+      },
+      {
+        "requestId": "18664.375",
+        "url": "http://127.0.0.1:5173/src/components/ToastContainer.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865485
+      },
+      {
+        "requestId": "18664.376",
+        "url": "http://127.0.0.1:5173/src/pages/admin/AdminDashboardPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865486
+      },
+      {
+        "requestId": "18664.377",
+        "url": "http://127.0.0.1:5173/src/pages/admin/UserManagementPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865487
+      },
+      {
+        "requestId": "18664.378",
+        "url": "http://127.0.0.1:5173/src/pages/admin/UserDetailPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865488
+      },
+      {
+        "requestId": "18664.379",
+        "url": "http://127.0.0.1:5173/src/pages/admin/JobManagementPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865489
+      },
+      {
+        "requestId": "18664.380",
+        "url": "http://127.0.0.1:5173/src/pages/admin/MatchingControlPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865490
+      },
+      {
+        "requestId": "18664.381",
+        "url": "http://127.0.0.1:5173/src/pages/admin/InterviewControlPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865492
+      },
+      {
+        "requestId": "18664.382",
+        "url": "http://127.0.0.1:5173/src/pages/admin/AnalyticsPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865493
+      },
+      {
+        "requestId": "18664.383",
+        "url": "http://127.0.0.1:5173/src/pages/admin/ContentManagementPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865494
+      },
+      {
+        "requestId": "18664.384",
+        "url": "http://127.0.0.1:5173/src/pages/admin/NotificationsPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865495
+      },
+      {
+        "requestId": "18664.385",
+        "url": "http://127.0.0.1:5173/src/pages/admin/AuditLogPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865496
+      },
+      {
+        "requestId": "18664.386",
+        "url": "http://127.0.0.1:5173/src/pages/admin/SystemConfigPage.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865498
+      },
+      {
+        "requestId": "18664.387",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/framer-motion.js?v=517f98b2",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865499
+      },
+      {
+        "requestId": "18664.388",
+        "url": "http://127.0.0.1:5173/src/pages/LandingPage.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865501
+      },
+      {
+        "requestId": "18664.389",
+        "url": "http://127.0.0.1:5173/src/pages/AuthPage.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865502
+      },
+      {
+        "requestId": "18664.390",
+        "url": "http://127.0.0.1:5173/src/pages/OnboardingPage.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865503
+      },
+      {
+        "requestId": "18664.391",
+        "url": "http://127.0.0.1:5173/src/components/NotificationBell.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865503
+      },
+      {
+        "requestId": "18664.392",
+        "url": "http://127.0.0.1:5173/src/layouts/DashboardLayout.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865504
+      },
+      {
+        "requestId": "18664.393",
+        "url": "http://127.0.0.1:5173/src/layouts/AdminLayout.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865506
+      },
+      {
+        "requestId": "18664.394",
+        "url": "http://127.0.0.1:5173/src/components/ScoreRing.jsx",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865506
+      },
+      {
+        "requestId": "18664.395",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/recharts.js?v=8e7572f8",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865508
+      },
+      {
+        "requestId": "18664.396",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/DashboardPages.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865509
+      },
+      {
+        "requestId": "18664.397",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dropzone.js?v=b8e2fd44",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865510
+      },
+      {
+        "requestId": "18664.398",
+        "url": "http://127.0.0.1:5173/src/components/CVWalkthrough.jsx?t=1778093649417",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865510
+      },
+      {
+        "requestId": "18664.399",
+        "url": "http://127.0.0.1:5173/src/lib/cvTemplates.js",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865511
+      },
+      {
+        "requestId": "18664.400",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/InterviewPage.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865512
+      },
+      {
+        "requestId": "18664.401",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/RecruiterPages.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865513
+      },
+      {
+        "requestId": "18664.402",
+        "url": "http://127.0.0.1:5173/src/components/ChatWidget.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865514
+      },
+      {
+        "requestId": "18664.403",
+        "url": "http://127.0.0.1:5173/src/pages/admin/AdminPages.css",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865515
+      },
+      {
+        "requestId": "18664.405",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-6LUNB4BT.js?v=7c7df215",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865516
+      },
+      {
+        "requestId": "18664.406",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/jszip.js?v=d84b5f75",
+        "method": "GET",
+        "type": "Script",
+        "ts": 1778094865517
+      },
+      {
+        "requestId": "18664.407",
+        "url": "http://127.0.0.1:5000/api/auth/recovery-questions/options",
+        "method": "GET",
+        "type": "Fetch",
+        "ts": 1778094865534
+      },
+      {
+        "requestId": "18664.409",
+        "url": "http://127.0.0.1:5000/api/auth/recovery-questions/options",
+        "method": "GET",
+        "type": "Fetch",
+        "ts": 1778094865534
+      }
+    ],
+    "responses": [
+      {
+        "requestId": "9368.27",
+        "url": "https://fonts.gstatic.com/s/googlesans/v62/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2vgCI.woff2",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "font/woff2",
+        "ts": 1778094860284
+      },
+      {
+        "requestId": "9368.78",
+        "url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.OAuthUi.en_US.ZMwkZ6MzVRM.es5.O/ck=boq-identity.OAuthUi.oxw-dCwzjKg.L.B1.O/am=nh8AAABQBIABAP7_3wBB1OB6BqBAAAAAAAAAAAAYAAAi/d=1/exm=_b,_tp/excm=_b,_tp,errorview/ed=1/wt=2/ujg=1/rs=AOaEmlGlqLPmdTVtIEreguo_Hm3I_GIzTg/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;Qi0VDf:vUyhef;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;UyjXyd:qXkWrc;VlRiDf:j7ZRif;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lGvXed:Gtn19d;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;twueg:ouk7y;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=byfTOb,lsjVmc,LEikZe",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "text/javascript",
+        "ts": 1778094861709
+      },
+      {
+        "requestId": "9368.80",
+        "url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.OAuthUi.en_US.ZMwkZ6MzVRM.es5.O/ck=boq-identity.OAuthUi.oxw-dCwzjKg.L.B1.O/am=nh8AAABQBIABAP7_3wBB1OB6BqBAAAAAAAAAAAAYAAAi/d=1/exm=DiaQ5,DqMihc,EFQ78c,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,MI6k7c,MY7mZe,MpJwZc,NLiXbe,PrPYRd,RyvaUb,SCuOPb,SD8Jgb,SpsfSb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YYmHzb,_b,_tp,byfTOb,cYShmd,eWuMIe,gJzDyc,hGRDJd,hKSk3e,hc6Ubd,inNHtf,kjKdXe,lazG7b,lsjVmc,lwddkf,m9oV,mI3LFb,mdR7q,n73qwf,oLggrd,qmdT9,siKnQd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,z0u0L,zbML3c,zr1jrb,zy0vNb/excm=_b,_tp,errorview/ed=1/wt=2/ujg=1/rs=AOaEmlGlqLPmdTVtIEreguo_Hm3I_GIzTg/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;Qi0VDf:vUyhef;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;UyjXyd:qXkWrc;VlRiDf:j7ZRif;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lGvXed:Gtn19d;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;twueg:ouk7y;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=ltDFwf,rmumx,E87wgc,qPYxq,Tbb4sb,yRXbo,bTi8wc,ywOR5c,PHUIyb",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "text/javascript",
+        "ts": 1778094861752
+      },
+      {
+        "requestId": "9368.79",
+        "url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.OAuthUi.en_US.ZMwkZ6MzVRM.es5.O/ck=boq-identity.OAuthUi.oxw-dCwzjKg.L.B1.O/am=nh8AAABQBIABAP7_3wBB1OB6BqBAAAAAAAAAAAAYAAAi/d=1/exm=LEikZe,_b,_tp,byfTOb,lsjVmc/excm=_b,_tp,errorview/ed=1/wt=2/ujg=1/rs=AOaEmlGlqLPmdTVtIEreguo_Hm3I_GIzTg/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;Qi0VDf:vUyhef;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;UyjXyd:qXkWrc;VlRiDf:j7ZRif;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lGvXed:Gtn19d;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;twueg:ouk7y;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=n73qwf,SCuOPb,IZT63,YYmHzb,vfuNJf,UUJqVe,ws9Tlc,KUM7Z,siKnQd,m9oV,RyvaUb,mI3LFb,vjKJJ,y5vRwf,gJzDyc,DqMihc,K1ZKnb,DiaQ5,hGRDJd,SD8Jgb,z0u0L,xiZRqc,L9OGUe,PrPYRd,MpJwZc,lazG7b,cYShmd,hc6Ubd,inNHtf,WpP9Yc,oLggrd,eWuMIe,xQtZb,lwddkf,SpsfSb,tUnxGc,mdR7q,EFQ78c,MI6k7c,kjKdXe,zbML3c,hKSk3e,zr1jrb,vHEMJe,YHI3We,YTxL4,Uas9Hd,zy0vNb,K0PMbc,qmdT9,MY7mZe,GwYlN,NLiXbe,LDQI",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "text/javascript",
+        "ts": 1778094863411
+      },
+      {
+        "requestId": "9368.81",
+        "url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.OAuthUi.en_US.ZMwkZ6MzVRM.es5.O/ck=boq-identity.OAuthUi.oxw-dCwzjKg.L.B1.O/am=nh8AAABQBIABAP7_3wBB1OB6BqBAAAAAAAAAAAAYAAAi/d=1/exm=DiaQ5,DqMihc,E87wgc,EFQ78c,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,MI6k7c,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RyvaUb,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YYmHzb,_b,_tp,bTi8wc,byfTOb,cYShmd,eWuMIe,gJzDyc,hGRDJd,hKSk3e,hc6Ubd,inNHtf,kjKdXe,lazG7b,lsjVmc,ltDFwf,lwddkf,m9oV,mI3LFb,mdR7q,n73qwf,oLggrd,qPYxq,qmdT9,rmumx,siKnQd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yRXbo,ywOR5c,z0u0L,zbML3c,zr1jrb,zy0vNb/excm=_b,_tp,errorview/ed=1/wt=2/ujg=1/rs=AOaEmlGlqLPmdTVtIEreguo_Hm3I_GIzTg/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;Qi0VDf:vUyhef;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;UyjXyd:qXkWrc;VlRiDf:j7ZRif;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lGvXed:Gtn19d;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;twueg:ouk7y;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=p3hmRc,LvGhrf,RqjULd",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "text/javascript",
+        "ts": 1778094864304
+      },
+      {
+        "requestId": "9368.83",
+        "url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.OAuthUi.en_US.ZMwkZ6MzVRM.es5.O/ck=boq-identity.OAuthUi.oxw-dCwzjKg.L.B1.O/am=nh8AAABQBIABAP7_3wBB1OB6BqBAAAAAAAAAAAAYAAAi/d=1/exm=DiaQ5,DqMihc,E87wgc,EFQ78c,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MI6k7c,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RqjULd,RyvaUb,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YYmHzb,_b,_tp,bTi8wc,byfTOb,cYShmd,eWuMIe,gJzDyc,hGRDJd,hKSk3e,hc6Ubd,inNHtf,kjKdXe,lazG7b,lsjVmc,ltDFwf,lwddkf,m9oV,mI3LFb,mdR7q,n73qwf,oLggrd,p3hmRc,qPYxq,qmdT9,rmumx,siKnQd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yRXbo,ywOR5c,z0u0L,zbML3c,zr1jrb,zy0vNb/excm=_b,_tp,errorview/ed=1/wt=2/ujg=1/rs=AOaEmlGlqLPmdTVtIEreguo_Hm3I_GIzTg/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;Qi0VDf:vUyhef;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;UyjXyd:qXkWrc;VlRiDf:j7ZRif;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lGvXed:Gtn19d;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;twueg:ouk7y;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=Wt6vjf,hhhU8,FCpbqb,WhJNk",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "text/javascript",
+        "ts": 1778094864672
+      },
+      {
+        "requestId": "9368.84",
+        "url": "https://www.google.com/favicon.ico",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "image/x-icon",
+        "ts": 1778094865038
+      },
+      {
+        "requestId": "85E4A15CAB1364D11E765D60FCFE140B",
+        "url": "https://play.google.com/log?format=json&hasfast=true&authuser=0",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "text/plain",
+        "ts": 1778094865155
+      },
+      {
+        "requestId": "A5A905A85CA0133DDD4D81E612C7133B",
+        "url": "http://127.0.0.1:5173/auth?mode=login",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/html",
+        "ts": 1778094865403
+      },
+      {
+        "requestId": "18664.318",
+        "url": "http://127.0.0.1:5173/@vite/client",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865424
+      },
+      {
+        "requestId": "18664.319",
+        "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "text/css",
+        "ts": 1778094865426
+      },
+      {
+        "requestId": "18664.320",
+        "url": "http://127.0.0.1:5173/src/main.jsx?t=1778093684175",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865428
+      },
+      {
+        "requestId": "18664.330",
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "font/woff2",
+        "ts": 1778094865430
+      },
+      {
+        "requestId": "18664.333",
+        "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+        "status": 200,
+        "statusText": "",
+        "mimeType": "font/woff2",
+        "ts": 1778094865431
+      },
+      {
+        "requestId": "18664.334",
+        "url": "http://127.0.0.1:5173/@react-refresh",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865435
+      },
+      {
+        "requestId": "18664.335",
+        "url": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865439
+      },
+      {
+        "requestId": "18664.336",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=bd6b0c2a",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865440
+      },
+      {
+        "requestId": "18664.337",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=bd6b0c2a",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865441
+      },
+      {
+        "requestId": "18664.338",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=894f3338",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865442
+      },
+      {
+        "requestId": "18664.339",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=6edf3bc8",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865444
+      },
+      {
+        "requestId": "18664.340",
+        "url": "http://127.0.0.1:5173/src/context/AppContext.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865445
+      },
+      {
+        "requestId": "18664.341",
+        "url": "http://127.0.0.1:5173/src/components/ErrorBoundary.jsx",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865446
+      },
+      {
+        "requestId": "18664.342",
+        "url": "http://127.0.0.1:5173/src/index.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865447
+      },
+      {
+        "requestId": "18664.343",
+        "url": "http://127.0.0.1:5173/src/App.jsx?t=1778093684175",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865448
+      },
+      {
+        "requestId": "18664.344",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-OTTQSYDI.js?v=7c7df215",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865450
+      },
+      {
+        "requestId": "18664.345",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-PR4QN5HX.js?v=7c7df215",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865451
+      },
+      {
+        "requestId": "18664.346",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-DA6N5A2T.js?v=7c7df215",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865452
+      },
+      {
+        "requestId": "18664.347",
+        "url": "http://127.0.0.1:5173/src/services/api.js?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865453
+      },
+      {
+        "requestId": "18664.348",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/lucide-react.js?v=64dc72f9",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865454
+      },
+      {
+        "requestId": "18664.349",
+        "url": "http://127.0.0.1:5173/src/pages/LandingPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865455
+      },
+      {
+        "requestId": "18664.350",
+        "url": "http://127.0.0.1:5173/src/pages/AuthPage.jsx?t=1778093684175",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865457
+      },
+      {
+        "requestId": "18664.351",
+        "url": "http://127.0.0.1:5173/src/pages/OnboardingPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865458
+      },
+      {
+        "requestId": "18664.352",
+        "url": "http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865459
+      },
+      {
+        "requestId": "18664.353",
+        "url": "http://127.0.0.1:5173/src/layouts/RecruiterLayout.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865460
+      },
+      {
+        "requestId": "18664.354",
+        "url": "http://127.0.0.1:5173/src/layouts/AdminLayout.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865462
+      },
+      {
+        "requestId": "18664.355",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/DashboardPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865463
+      },
+      {
+        "requestId": "18664.356",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/CVAnalysisPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865465
+      },
+      {
+        "requestId": "18664.357",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/SkillGapsPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865466
+      },
+      {
+        "requestId": "18664.358",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/SkillRoadmapPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865467
+      },
+      {
+        "requestId": "18664.359",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/LearningPathsPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865468
+      },
+      {
+        "requestId": "18664.360",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/CVEnhancePage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865469
+      },
+      {
+        "requestId": "18664.361",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/GrowthPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865470
+      },
+      {
+        "requestId": "18664.362",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/SettingsPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865471
+      },
+      {
+        "requestId": "18664.363",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/JobBoardPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865472
+      },
+      {
+        "requestId": "18664.364",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/JobDetailPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865473
+      },
+      {
+        "requestId": "18664.365",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/InterviewPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865475
+      },
+      {
+        "requestId": "18664.366",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/RecruiterInboxPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865476
+      },
+      {
+        "requestId": "18664.367",
+        "url": "http://127.0.0.1:5173/src/pages/community/CommunityPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865477
+      },
+      {
+        "requestId": "18664.368",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/RecruiterDashboardPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865478
+      },
+      {
+        "requestId": "18664.369",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/PostJobPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865479
+      },
+      {
+        "requestId": "18664.370",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/MyJobsPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865480
+      },
+      {
+        "requestId": "18664.371",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/JobApplicantsPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865481
+      },
+      {
+        "requestId": "18664.372",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/RecruiterInboxPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865482
+      },
+      {
+        "requestId": "18664.373",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/RecruiterApplicantDetailPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865483
+      },
+      {
+        "requestId": "18664.374",
+        "url": "http://127.0.0.1:5173/src/components/ChatWidget.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865484
+      },
+      {
+        "requestId": "18664.375",
+        "url": "http://127.0.0.1:5173/src/components/ToastContainer.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865486
+      },
+      {
+        "requestId": "18664.376",
+        "url": "http://127.0.0.1:5173/src/pages/admin/AdminDashboardPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865487
+      },
+      {
+        "requestId": "18664.377",
+        "url": "http://127.0.0.1:5173/src/pages/admin/UserManagementPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865488
+      },
+      {
+        "requestId": "18664.378",
+        "url": "http://127.0.0.1:5173/src/pages/admin/UserDetailPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865489
+      },
+      {
+        "requestId": "18664.379",
+        "url": "http://127.0.0.1:5173/src/pages/admin/JobManagementPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865490
+      },
+      {
+        "requestId": "18664.380",
+        "url": "http://127.0.0.1:5173/src/pages/admin/MatchingControlPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865491
+      },
+      {
+        "requestId": "18664.381",
+        "url": "http://127.0.0.1:5173/src/pages/admin/InterviewControlPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865492
+      },
+      {
+        "requestId": "18664.382",
+        "url": "http://127.0.0.1:5173/src/pages/admin/AnalyticsPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865493
+      },
+      {
+        "requestId": "18664.383",
+        "url": "http://127.0.0.1:5173/src/pages/admin/ContentManagementPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865495
+      },
+      {
+        "requestId": "18664.384",
+        "url": "http://127.0.0.1:5173/src/pages/admin/NotificationsPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865496
+      },
+      {
+        "requestId": "18664.385",
+        "url": "http://127.0.0.1:5173/src/pages/admin/AuditLogPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865497
+      },
+      {
+        "requestId": "18664.386",
+        "url": "http://127.0.0.1:5173/src/pages/admin/SystemConfigPage.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865499
+      },
+      {
+        "requestId": "18664.387",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/framer-motion.js?v=517f98b2",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865500
+      },
+      {
+        "requestId": "18664.388",
+        "url": "http://127.0.0.1:5173/src/pages/LandingPage.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865501
+      },
+      {
+        "requestId": "18664.389",
+        "url": "http://127.0.0.1:5173/src/pages/AuthPage.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865502
+      },
+      {
+        "requestId": "18664.390",
+        "url": "http://127.0.0.1:5173/src/pages/OnboardingPage.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865503
+      },
+      {
+        "requestId": "18664.391",
+        "url": "http://127.0.0.1:5173/src/components/NotificationBell.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865504
+      },
+      {
+        "requestId": "18664.392",
+        "url": "http://127.0.0.1:5173/src/layouts/DashboardLayout.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865505
+      },
+      {
+        "requestId": "18664.393",
+        "url": "http://127.0.0.1:5173/src/layouts/AdminLayout.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865506
+      },
+      {
+        "requestId": "18664.394",
+        "url": "http://127.0.0.1:5173/src/components/ScoreRing.jsx",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865507
+      },
+      {
+        "requestId": "18664.395",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/recharts.js?v=8e7572f8",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865508
+      },
+      {
+        "requestId": "18664.396",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/DashboardPages.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865509
+      },
+      {
+        "requestId": "18664.397",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dropzone.js?v=b8e2fd44",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865510
+      },
+      {
+        "requestId": "18664.398",
+        "url": "http://127.0.0.1:5173/src/components/CVWalkthrough.jsx?t=1778093649417",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865511
+      },
+      {
+        "requestId": "18664.399",
+        "url": "http://127.0.0.1:5173/src/lib/cvTemplates.js",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865512
+      },
+      {
+        "requestId": "18664.400",
+        "url": "http://127.0.0.1:5173/src/pages/dashboard/InterviewPage.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865513
+      },
+      {
+        "requestId": "18664.401",
+        "url": "http://127.0.0.1:5173/src/pages/recruiter/RecruiterPages.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865514
+      },
+      {
+        "requestId": "18664.402",
+        "url": "http://127.0.0.1:5173/src/components/ChatWidget.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865515
+      },
+      {
+        "requestId": "18664.403",
+        "url": "http://127.0.0.1:5173/src/pages/admin/AdminPages.css",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865515
+      },
+      {
+        "requestId": "18664.405",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-6LUNB4BT.js?v=7c7df215",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865517
+      },
+      {
+        "requestId": "18664.406",
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/jszip.js?v=d84b5f75",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "text/javascript",
+        "ts": 1778094865518
+      },
+      {
+        "requestId": "18664.407",
+        "url": "http://127.0.0.1:5000/api/auth/recovery-questions/options",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "application/json",
+        "ts": 1778094865558
+      },
+      {
+        "requestId": "18664.409",
+        "url": "http://127.0.0.1:5000/api/auth/recovery-questions/options",
+        "status": 200,
+        "statusText": "OK",
+        "mimeType": "application/json",
+        "ts": 1778094865558
+      }
+    ],
+    "failures": []
+  }
+}

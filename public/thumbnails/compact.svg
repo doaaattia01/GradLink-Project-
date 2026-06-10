@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340" preserveAspectRatio="xMidYMid meet">
+  <rect width="240" height="340" fill="#ffffff"/>
+
+  <!-- Centered header with thin brown rule -->
+  <text x="120" y="28" text-anchor="middle" font-family="'IBM Plex Sans', sans-serif" font-size="14" font-weight="bold" fill="#3D3530">John Doe</text>
+  <text x="120" y="40" text-anchor="middle" font-family="'IBM Plex Sans', sans-serif" font-size="6.5" fill="#52606d">email@example.com  ·  +1 555 0100  ·  linkedin/jdoe  ·  San Francisco</text>
+  <line x1="20" y1="46" x2="220" y2="46" stroke="#3D3530" stroke-width="1"/>
+
+  <!-- SUMMARY box -->
+  <rect x="20" y="54" width="200" height="34" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.5"/>
+  <text x="26" y="64" font-family="'IBM Plex Sans', sans-serif" font-size="7.5" font-weight="bold" fill="#3D3530" letter-spacing="1">SUMMARY</text>
+  <line x1="26" y1="67" x2="214" y2="67" stroke="#cccccc" stroke-width="0.3"/>
+  <rect x="26" y="72" width="186" height="2" rx="1" fill="#e2e8f0"/>
+  <rect x="26" y="77" width="178" height="2" rx="1" fill="#e2e8f0"/>
+  <rect x="26" y="82" width="170" height="2" rx="1" fill="#e2e8f0"/>
+
+  <!-- EXPERIENCE box -->
+  <rect x="20" y="94" width="200" height="78" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.5"/>
+  <text x="26" y="104" font-family="'IBM Plex Sans', sans-serif" font-size="7.5" font-weight="bold" fill="#3D3530" letter-spacing="1">EXPERIENCE</text>
+  <line x1="26" y1="107" x2="214" y2="107" stroke="#cccccc" stroke-width="0.3"/>
+
+  <text x="26" y="117" font-family="'IBM Plex Sans', sans-serif" font-size="6.8" font-weight="bold" fill="#1f2933">Senior Engineer — Acme Corp</text>
+  <text x="214" y="117" text-anchor="end" font-family="'IBM Plex Sans', sans-serif" font-size="5.6" font-style="italic" fill="#6b7280">2022 — Present</text>
+  <text x="30" y="124" font-family="'IBM Plex Sans', sans-serif" font-size="5.8" fill="#2d3748">• Built distributed systems serving over 1M users</text>
+  <text x="30" y="130" font-family="'IBM Plex Sans', sans-serif" font-size="5.8" fill="#2d3748">• Reduced API latency by 40% via caching layer</text>
+
+  <text x="26" y="140" font-family="'IBM Plex Sans', sans-serif" font-size="6.8" font-weight="bold" fill="#1f2933">Engineer — Startup Inc.</text>
+  <text x="214" y="140" text-anchor="end" font-family="'IBM Plex Sans', sans-serif" font-size="5.6" font-style="italic" fill="#6b7280">2020 — 2022</text>
+  <text x="30" y="147" font-family="'IBM Plex Sans', sans-serif" font-size="5.8" fill="#2d3748">• Shipped React dashboard for 12 clients</text>
+  <text x="30" y="153" font-family="'IBM Plex Sans', sans-serif" font-size="5.8" fill="#2d3748">• Implemented OAuth/SSO subsystem</text>
+
+  <text x="26" y="163" font-family="'IBM Plex Sans', sans-serif" font-size="6.8" font-weight="bold" fill="#1f2933">Junior Dev — Internship Co.</text>
+  <text x="214" y="163" text-anchor="end" font-family="'IBM Plex Sans', sans-serif" font-size="5.6" font-style="italic" fill="#6b7280">2019 — 2020</text>
+
+  <!-- EDUCATION box -->
+  <rect x="20" y="178" width="200" height="24" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.5"/>
+  <text x="26" y="188" font-family="'IBM Plex Sans', sans-serif" font-size="7.5" font-weight="bold" fill="#3D3530" letter-spacing="1">EDUCATION</text>
+  <line x1="26" y1="191" x2="214" y2="191" stroke="#cccccc" stroke-width="0.3"/>
+  <text x="26" y="199" font-family="'IBM Plex Sans', sans-serif" font-size="6.5" font-weight="bold" fill="#1f2933">BSc Computer Science — MIT</text>
+  <text x="214" y="199" text-anchor="end" font-family="'IBM Plex Sans', sans-serif" font-size="5.6" font-style="italic" fill="#6b7280">2018 — 2022</text>
+
+  <!-- PROJECTS box -->
+  <rect x="20" y="208" width="200" height="44" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.5"/>
+  <text x="26" y="218" font-family="'IBM Plex Sans', sans-serif" font-size="7.5" font-weight="bold" fill="#3D3530" letter-spacing="1">PROJECTS</text>
+  <line x1="26" y1="221" x2="214" y2="221" stroke="#cccccc" stroke-width="0.3"/>
+  <text x="26" y="229" font-family="'IBM Plex Sans', sans-serif" font-size="6.5" font-weight="bold" fill="#1f2933">PathFinder — visualizer</text>
+  <text x="214" y="229" text-anchor="end" font-family="'IBM Plex Sans', sans-serif" font-size="5.6" font-style="italic" fill="#6b7280">2023</text>
+  <text x="30" y="236" font-family="'IBM Plex Sans', sans-serif" font-size="5.8" fill="#2d3748">• 2k GitHub stars; A*, BFS, Dijkstra</text>
+  <text x="26" y="245" font-family="'IBM Plex Sans', sans-serif" font-size="6.5" font-weight="bold" fill="#1f2933">PromptCache — LLM cache layer</text>
+  <text x="214" y="245" text-anchor="end" font-family="'IBM Plex Sans', sans-serif" font-size="5.6" font-style="italic" fill="#6b7280">2024</text>
+
+  <!-- SKILLS box -->
+  <rect x="20" y="258" width="200" height="32" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.5"/>
+  <text x="26" y="268" font-family="'IBM Plex Sans', sans-serif" font-size="7.5" font-weight="bold" fill="#3D3530" letter-spacing="1">SKILLS</text>
+  <line x1="26" y1="271" x2="214" y2="271" stroke="#cccccc" stroke-width="0.3"/>
+  <text x="26" y="279" font-family="'IBM Plex Sans', sans-serif" font-size="6" fill="#1f2933">Python · JavaScript · TypeScript · React · Node.js · Go · Rust</text>
+  <text x="26" y="286" font-family="'IBM Plex Sans', sans-serif" font-size="6" fill="#1f2933">Docker · Kubernetes · AWS · PostgreSQL · Redis · Git · Linux</text>
+
+  <!-- CERTIFICATIONS box -->
+  <rect x="20" y="296" width="200" height="20" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.5"/>
+  <text x="26" y="306" font-family="'IBM Plex Sans', sans-serif" font-size="7.5" font-weight="bold" fill="#3D3530" letter-spacing="1">CERTIFICATIONS</text>
+  <line x1="26" y1="309" x2="214" y2="309" stroke="#cccccc" stroke-width="0.3"/>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340" preserveAspectRatio="xMidYMid meet">
+  <rect width="240" height="340" fill="#ffffff"/>
+
+  <!-- Navy header band -->
+  <rect x="0" y="0" width="240" height="44" fill="#0A1628"/>
+  <text x="120" y="22" text-anchor="middle" font-family="'Inter', sans-serif" font-size="13" font-weight="800" fill="#ffffff" letter-spacing="2.4">JOHN DOE</text>
+  <text x="120" y="34" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6.5" fill="#C9A84C" letter-spacing="1.4">SOFTWARE ENGINEER</text>
+  <!-- Gold accent line -->
+  <rect x="0" y="44" width="240" height="2" fill="#C9A84C"/>
+
+  <!-- Sidebar background -->
+  <rect x="0" y="46" width="72" height="294" fill="#f6f7f9"/>
+  <line x1="72" y1="46" x2="72" y2="340" stroke="#d8dadf" stroke-width="0.5"/>
+
+  <!-- Sidebar: CONTACT -->
+  <text x="8" y="60" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#0A1628" letter-spacing="1.2">CONTACT</text>
+  <line x1="8" y1="64" x2="64" y2="64" stroke="#d8dadf" stroke-width="0.4"/>
+  <rect x="8" y="64" width="14" height="1.5" fill="#C9A84C"/>
+  <text x="8" y="74" font-family="'Inter', sans-serif" font-size="5.2" fill="#1a202c">jdoe@example.com</text>
+  <text x="8" y="82" font-family="'Inter', sans-serif" font-size="5.2" fill="#1a202c">+1 555 0100</text>
+  <text x="8" y="90" font-family="'Inter', sans-serif" font-size="5.2" fill="#1a202c">linkedin/jdoe</text>
+  <text x="8" y="98" font-family="'Inter', sans-serif" font-size="5.2" fill="#1a202c">github/jdoe</text>
+  <text x="8" y="106" font-family="'Inter', sans-serif" font-size="5.2" fill="#1a202c">San Francisco</text>
+
+  <!-- Sidebar: SKILLS -->
+  <text x="8" y="124" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#0A1628" letter-spacing="1.2">SKILLS</text>
+  <line x1="8" y1="128" x2="64" y2="128" stroke="#d8dadf" stroke-width="0.4"/>
+  <rect x="8" y="128" width="14" height="1.5" fill="#C9A84C"/>
+  <text x="8" y="138" font-family="'Inter', sans-serif" font-size="5" font-weight="700" fill="#0A1628" letter-spacing="0.6">CORE</text>
+  <text x="8" y="146" font-family="'Inter', sans-serif" font-size="5.2" fill="#2d3748">JavaScript</text>
+  <text x="8" y="153" font-family="'Inter', sans-serif" font-size="5.2" fill="#2d3748">TypeScript</text>
+  <text x="8" y="160" font-family="'Inter', sans-serif" font-size="5.2" fill="#2d3748">Python</text>
+  <text x="8" y="167" font-family="'Inter', sans-serif" font-size="5.2" fill="#2d3748">React</text>
+  <text x="8" y="174" font-family="'Inter', sans-serif" font-size="5.2" fill="#2d3748">Node.js</text>
+
+  <!-- Sidebar: EDUCATION -->
+  <text x="8" y="192" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#0A1628" letter-spacing="1.2">EDUCATION</text>
+  <line x1="8" y1="196" x2="64" y2="196" stroke="#d8dadf" stroke-width="0.4"/>
+  <rect x="8" y="196" width="14" height="1.5" fill="#C9A84C"/>
+  <text x="8" y="206" font-family="'Inter', sans-serif" font-size="5.2" font-weight="600" fill="#1a202c">BSc Comp Sci</text>
+  <text x="8" y="213" font-family="'Inter', sans-serif" font-size="5" fill="#1a202c">MIT, 2022</text>
+
+  <!-- Sidebar: CERTIFICATIONS -->
+  <text x="8" y="230" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#0A1628" letter-spacing="1.2">CERTS</text>
+  <line x1="8" y1="234" x2="64" y2="234" stroke="#d8dadf" stroke-width="0.4"/>
+  <rect x="8" y="234" width="14" height="1.5" fill="#C9A84C"/>
+  <text x="8" y="244" font-family="'Inter', sans-serif" font-size="5" fill="#1a202c">AWS Architect</text>
+  <text x="8" y="251" font-family="'Inter', sans-serif" font-size="5" fill="#1a202c">CKAD</text>
+
+  <!-- Main column: PROFESSIONAL SUMMARY -->
+  <text x="82" y="60" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#0A1628" letter-spacing="1.2">PROFESSIONAL SUMMARY</text>
+  <line x1="82" y1="64" x2="226" y2="64" stroke="#d8dadf" stroke-width="0.4"/>
+  <rect x="82" y="64" width="14" height="1.5" fill="#C9A84C"/>
+  <rect x="82" y="72" width="142" height="2" rx="1" fill="#e2e8f0"/>
+  <rect x="82" y="78" width="138" height="2" rx="1" fill="#e2e8f0"/>
+  <rect x="82" y="84" width="128" height="2" rx="1" fill="#e2e8f0"/>
+  <rect x="82" y="90" width="100" height="2" rx="1" fill="#e2e8f0"/>
+
+  <!-- Main: EXPERIENCE -->
+  <text x="82" y="108" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#0A1628" letter-spacing="1.2">EXPERIENCE</text>
+  <line x1="82" y1="112" x2="226" y2="112" stroke="#d8dadf" stroke-width="0.4"/>
+  <rect x="82" y="112" width="14" height="1.5" fill="#C9A84C"/>
+
+  <text x="82" y="124" font-family="'Inter', sans-serif" font-size="6.5" font-weight="700" fill="#0A1628">Senior Software Engineer</text>
+  <text x="226" y="124" text-anchor="end" font-family="'Inter', sans-serif" font-size="5" font-style="italic" fill="#6b7280">2022 — Present</text>
+  <text x="82" y="132" font-family="'Inter', sans-serif" font-size="5.5" font-weight="600" fill="#374151">Acme Corporation</text>
+  <text x="86" y="140" font-family="'Inter', sans-serif" font-size="5.2" fill="#C9A84C">•</text>
+  <rect x="92" y="138" width="128" height="2" rx="1" fill="#e2e8f0"/>
+  <text x="86" y="148" font-family="'Inter', sans-serif" font-size="5.2" fill="#C9A84C">•</text>
+  <rect x="92" y="146" width="120" height="2" rx="1" fill="#e2e8f0"/>
+  <text x="86" y="156" font-family="'Inter', sans-serif" font-size="5.2" fill="#C9A84C">•</text>
+  <rect x="92" y="154" width="110" height="2" rx="1" fill="#e2e8f0"/>
+
+  <text x="82" y="172" font-family="'Inter', sans-serif" font-size="6.5" font-weight="700" fill="#0A1628">Software Engineer</text>
+  <text x="226" y="172" text-anchor="end" font-family="'Inter', sans-serif" font-size="5" font-style="italic" fill="#6b7280">2020 — 2022</text>
+  <text x="82" y="180" font-family="'Inter', sans-serif" font-size="5.5" font-weight="600" fill="#374151">Startup Inc.</text>
+  <text x="86" y="188" font-family="'Inter', sans-serif" font-size="5.2" fill="#C9A84C">•</text>
+  <rect x="92" y="186" width="128" height="2" rx="1" fill="#e2e8f0"/>
+  <text x="86" y="196" font-family="'Inter', sans-serif" font-size="5.2" fill="#C9A84C">•</text>
+  <rect x="92" y="194" width="118" height="2" rx="1" fill="#e2e8f0"/>
+
+  <!-- Main: PROJECTS -->
+  <text x="82" y="214" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#0A1628" letter-spacing="1.2">PROJECTS</text>
+  <line x1="82" y1="218" x2="226" y2="218" stroke="#d8dadf" stroke-width="0.4"/>
+  <rect x="82" y="218" width="14" height="1.5" fill="#C9A84C"/>
+  <text x="82" y="228" font-family="'Inter', sans-serif" font-size="6.2" font-weight="700" fill="#0A1628">PathFinder</text>
+  <text x="82" y="235" font-family="'Inter', sans-serif" font-size="5" font-style="italic" fill="#6b7280">Python  •  FastAPI  •  PostgreSQL</text>
+  <text x="86" y="244" font-family="'Inter', sans-serif" font-size="5.2" fill="#C9A84C">•</text>
+  <rect x="92" y="242" width="120" height="2" rx="1" fill="#e2e8f0"/>
+</svg>

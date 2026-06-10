@@ -18,6 +18,7 @@ dist-ssr
 uploads/
 tmp-*
 backend-upload-debug*.log
+.tmp-google-debug
 
 # Editor directories and files
 .vscode/*
